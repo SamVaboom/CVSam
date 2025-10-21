@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive curriculum vitae for electrical engineering innovator Sam Musterman.">
+    <title>Sam Musterman — Electrical Engineering Innovator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+    <div class="theme-toggle" role="group" aria-label="Toggle color theme">
+        <button type="button" id="theme-toggle" aria-pressed="false" title="Toggle color theme">
+            <span class="toggle-icon" aria-hidden="true">🌙</span>
+            <span class="toggle-label">Dark Mode</span>
+        </button>
+    </div>
+
+    <header class="hero" id="top">
+        <div class="hero__content">
+            <div class="hero__badge">Winner — European Young Engineer Challenge 2025</div>
+            <h1>Sam Musterman</h1>
+            <p class="hero__subtitle">Electrifying innovation through sustainable hardware, adaptive software, and human-centered automation.</p>
+            <div class="hero__meta">
+                <span>Electrical Engineering Student · TU Munich</span>
+                <span>Munich, Germany</span>
+            </div>
+            <div class="hero__actions">
+                <button class="btn btn--primary" data-scroll-to="#projects">Explore Portfolio</button>
+                <button class="btn btn--ghost" id="download-resume">Download Résumé</button>
+            </div>
+            <ul class="hero__stats" aria-label="Key achievements">
+                <li>
+                    <span class="stat__value" data-counter="18">0</span>
+                    <span class="stat__label">Deployed prototypes</span>
+                </li>
+                <li>
+                    <span class="stat__value" data-counter="11">0</span>
+                    <span class="stat__label">Patents & disclosures</span>
+                </li>
+                <li>
+                    <span class="stat__value" data-counter="27">0</span>
+                    <span class="stat__label">Team members mentored</span>
+                </li>
+            </ul>
+        </div>
+        <figure class="hero__visual" aria-label="Portrait of Sam Musterman">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80" alt="Sam Musterman smiling in a lab" loading="lazy">
+            <figcaption>"The best circuits translate empathy into electrons."</figcaption>
+        </figure>
+    </header>
+
+    <main>
+        <section class="about" id="about">
+            <h2>About Sam</h2>
+            <p>Sam Musterman is a polyglot electrical engineer who fuses power electronics, embedded AI, and immersive prototyping to craft resilient systems for future-ready cities. Fluent in English (C1), German (C2), and Spanish (A2), Sam leads multicultural teams to deliver accessible technology that solves human challenges.</p>
+            <div class="about__grid">
+                <article class="about__card">
+                    <h3>Mission</h3>
+                    <p>Champion climate-conscious automation that reduces waste and elevates the human experience through equitable design.</p>
+                </article>
+                <article class="about__card">
+                    <h3>Superpowers</h3>
+                    <ul>
+                        <li>Embedded AI co-processors for energy optimization</li>
+                        <li>Rapid prototyping: additive manufacturing & CNC</li>
+                        <li>Data-driven leadership with global teams</li>
+                    </ul>
+                </article>
+                <article class="about__card">
+                    <h3>Currently Exploring</h3>
+                    <p>Bio-inspired robotics and neuromorphic control loops that translate sensor fusion into expressive motion.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="experience" id="experience">
+            <div class="section__header">
+                <h2>Experience Timeline</h2>
+                <p>Highlighting multidisciplinary roles across research labs, startups, and community-led initiatives.</p>
+            </div>
+            <div class="timeline">
+                <article class="timeline__item">
+                    <time datetime="2024-06">Jun 2024 – Present</time>
+                    <div>
+                        <h3>Lead Embedded Systems Intern · QuantumLeaf Energy</h3>
+                        <p>Architected a modular microgrid controller that reduced energy leakage by <strong>38%</strong> through adaptive edge inference and predictive maintenance alerts.</p>
+                        <ul>
+                            <li>Implemented C++ firmware with on-device federated learning for sensor fault detection.</li>
+                            <li>Coordinated a 9-person interdisciplinary squad to deliver production-ready hardware in 12 weeks.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="timeline__item">
+                    <time datetime="2023-02">Feb 2023 – May 2024</time>
+                    <div>
+                        <h3>Robotics Innovation Fellow · Munich Urban Lab</h3>
+                        <p>Designed a fleet of autonomous service robots that cut logistics response time by <strong>62%</strong> for municipal emergency teams.</p>
+                        <ul>
+                            <li>Developed ROS2 modules in Python for real-time SLAM and collaborative task planning.</li>
+                            <li>Introduced inclusive design sprints with citizens, resulting in a 94% satisfaction index.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="timeline__item">
+                    <time datetime="2022-01">Jan 2022 – Jan 2023</time>
+                    <div>
+                        <h3>Hardware Systems Coordinator · TU Munich MakerSpace</h3>
+                        <p>Scaled the prototyping lab to support 120+ simultaneous builds, instituting predictive maintenance and digital twins for all key machinery.</p>
+                        <ul>
+                            <li>Authored safety-first workflows adopted by 30 partner institutions.</li>
+                            <li>Coached 150 students annually on precision instrumentation, additive manufacturing, and design validation.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="section__header">
+                <h2>Adaptive Skill Matrix</h2>
+                <p>Select a pillar to explore the depth of expertise. Progress bars will ignite as they enter view.</p>
+            </div>
+            <div class="skill-tabs" role="tablist" aria-label="Skill categories">
+                <button class="skill-tabs__tab active" role="tab" aria-selected="true" data-skill-tab="engineering">Power & Embedded</button>
+                <button class="skill-tabs__tab" role="tab" aria-selected="false" data-skill-tab="software">Software Intelligence</button>
+                <button class="skill-tabs__tab" role="tab" aria-selected="false" data-skill-tab="leadership">Leadership & Impact</button>
+            </div>
+            <div class="skill-panels">
+                <div class="skill-panel active" id="engineering" role="tabpanel">
+                    <article class="skill">
+                        <h3>Embedded C++ (RTOS)</h3>
+                        <div class="skill__bar" data-progress="93"></div>
+                    </article>
+                    <article class="skill">
+                        <h3>Power Electronics Simulation</h3>
+                        <div class="skill__bar" data-progress="88"></div>
+                    </article>
+                    <article class="skill">
+                        <h3>Rapid Prototyping & Additive Manufacturing</h3>
+                        <div class="skill__bar" data-progress="91"></div>
+                    </article>
+                </div>
+                <div class="skill-panel" id="software" role="tabpanel">
+                    <article class="skill">
+                        <h3>Python for Robotics (ROS2, OpenCV, PyTorch)</h3>
+                        <div class="skill__bar" data-progress="95"></div>
+                    </article>
+                    <article class="skill">
+                        <h3>Edge AI Optimization</h3>
+                        <div class="skill__bar" data-progress="86"></div>
+                    </article>
+                    <article class="skill">
+                        <h3>Data Visualization & Interaction Design</h3>
+                        <div class="skill__bar" data-progress="84"></div>
+                    </article>
+                </div>
+                <div class="skill-panel" id="leadership" role="tabpanel">
+                    <article class="skill">
+                        <h3>Technical Program Leadership</h3>
+                        <div class="skill__bar" data-progress="90"></div>
+                    </article>
+                    <article class="skill">
+                        <h3>Human-Centered Design Facilitation</h3>
+                        <div class="skill__bar" data-progress="89"></div>
+                    </article>
+                    <article class="skill">
+                        <h3>Multilingual Communication & Storytelling</h3>
+                        <div class="skill__bar" data-progress="92"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="section__header">
+                <h2>Flagship Projects</h2>
+                <p>Filter to reveal hardware, software, or research breakthroughs. Open any card for immersive detail.</p>
+            </div>
+            <div class="project-filters" role="group" aria-label="Filter projects">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hardware">Hardware</button>
+                <button class="filter-btn" data-filter="software">Software</button>
+                <button class="filter-btn" data-filter="research">Research</button>
+            </div>
+            <div class="project-grid" role="list">
+                <article class="project-card" role="listitem" data-category="hardware">
+                    <div class="project-card__header">
+                        <h3>Smart Home Controller</h3>
+                        <span class="project-card__badge">Hardware</span>
+                    </div>
+                    <p>Low-power, self-healing network orchestrating lighting, HVAC, and safety sensors through a privacy-first mobile app.</p>
+                    <ul>
+                        <li>Cut household energy use by 33% across 20 pilot homes.</li>
+                        <li>Integrated fail-safe protocols ensuring 99.99% uptime.</li>
+                    </ul>
+                    <button class="project-card__cta" data-project="smart-home">Dive Deeper</button>
+                </article>
+
+                <article class="project-card" role="listitem" data-category="hardware">
+                    <div class="project-card__header">
+                        <h3>3D-Printed Robotic Arm</h3>
+                        <span class="project-card__badge">Hardware</span>
+                    </div>
+                    <p>Biomimetic robotic arm with tactile sensing and reinforcement learning to accelerate vocational rehabilitation.</p>
+                    <ul>
+                        <li>Adaptive grip modules with <strong>7 DoF</strong> precision.</li>
+                        <li>Reduced component cost by 54% using recycled composites.</li>
+                    </ul>
+                    <button class="project-card__cta" data-project="robotic-arm">Dive Deeper</button>
+                </article>
+
+                <article class="project-card" role="listitem" data-category="software">
+                    <div class="project-card__header">
+                        <h3>NeuroGrid Analytics</h3>
+                        <span class="project-card__badge">Software</span>
+                    </div>
+                    <p>Real-time grid stability AI with interpretable dashboards for utility operators across Europe.</p>
+                    <ul>
+                        <li>Predicted demand spikes with 94.7% accuracy.</li>
+                        <li>Delivered explainability layers for critical infrastructure audits.</li>
+                    </ul>
+                    <button class="project-card__cta" data-project="neurogrid">Dive Deeper</button>
+                </article>
+
+                <article class="project-card" role="listitem" data-category="research">
+                    <div class="project-card__header">
+                        <h3>Bioadaptive Sensor Mesh</h3>
+                        <span class="project-card__badge">Research</span>
+                    </div>
+                    <p>Wearable sensor suite translating muscle activity into haptic cues for inclusive navigation.</p>
+                    <ul>
+                        <li>Published in <em>IEEE Sensors Journal</em>, 2024.</li>
+                        <li>Raised accessibility satisfaction scores by 47% in trials.</li>
+                    </ul>
+                    <button class="project-card__cta" data-project="sensor-mesh">Dive Deeper</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="recognition" id="recognition">
+            <div class="section__header">
+                <h2>Awards & Recognition</h2>
+                <p>Celebrating impact across competitions, conferences, and community initiatives.</p>
+            </div>
+            <div class="recognition__marquee" aria-live="polite">
+                <div class="marquee__track">
+                    <span>🏆 IEEE Global Hardware Hackathon Grand Prize</span>
+                    <span>🥇 European Young Engineer Challenge Laureate</span>
+                    <span>🥈 Siemens Sustainable Cities Grant Winner</span>
+                    <span>🌍 UNESCO Inclusive Tech Fellowship</span>
+                    <span>🏅 TU Munich Presidential Innovation Medal</span>
+                </div>
+            </div>
+            <div class="recognition__grid">
+                <article>
+                    <h3>Keynotes & Panels</h3>
+                    <p>Featured speaker at Hannover Messe, re:publica, and European Robotics Forum on scalable smart infrastructure.</p>
+                </article>
+                <article>
+                    <h3>Publications</h3>
+                    <p>Co-authored six peer-reviewed papers spanning autonomous energy systems, digital ethics, and tactile robotics.</p>
+                </article>
+                <article>
+                    <h3>Community</h3>
+                    <p>Co-founded the <strong>Open Hardware Bridges</strong> collective mentoring 120+ underrepresented makers across Europe.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="section__header">
+                <h2>Testimonials</h2>
+                <p>Tap to reveal the impact Sam delivers as a collaborator and leader.</p>
+            </div>
+            <div class="testimonial-slider" role="list">
+                <article class="testimonial" role="listitem">
+                    <blockquote>
+                        "Sam translates complex engineering into accessible narratives that rally entire communities behind sustainable tech."
+                    </blockquote>
+                    <p class="testimonial__author">— Dr. Lara Schenk, Director, Munich Urban Lab</p>
+                </article>
+                <article class="testimonial" role="listitem">
+                    <blockquote>
+                        "Our microgrids are now both greener and smarter. Sam's foresight saved us millions in deferred maintenance."
+                    </blockquote>
+                    <p class="testimonial__author">— Prof. Mateo Ibáñez, CTO, QuantumLeaf Energy</p>
+                </article>
+                <article class="testimonial" role="listitem">
+                    <blockquote>
+                        "Every student Sam mentors leaves with a prototype, a plan, and the confidence to build for humanity."
+                    </blockquote>
+                    <p class="testimonial__author">— Martina Vogel, Lead Maker Coach, TU Munich</p>
+                </article>
+            </div>
+            <div class="slider-controls" role="group" aria-label="Testimonial navigation">
+                <button class="slider-btn" data-direction="prev" aria-label="View previous testimonial">‹</button>
+                <button class="slider-btn" data-direction="next" aria-label="View next testimonial">›</button>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="section__header">
+                <h2>Let's Collaborate</h2>
+                <p>Whether it’s climate-resilient infrastructure or empathetic robotics, Sam is ready to co-create remarkable solutions.</p>
+            </div>
+            <div class="contact__grid">
+                <div>
+                    <ul class="contact__list">
+                        <li><strong>Email:</strong> <a href="mailto:sam.musterman@example.com">sam.musterman@example.com</a></li>
+                        <li><strong>Phone:</strong> +49 89 5555 1313</li>
+                        <li><strong>Portfolio:</strong> <a href="https://musterman.studio" target="_blank" rel="noopener">musterman.studio</a></li>
+                        <li><strong>Languages:</strong> English (C1), German (C2), Spanish (A2)</li>
+                    </ul>
+                    <div class="contact__actions">
+                        <button class="btn btn--primary" id="copy-email">Copy Email</button>
+                        <button class="btn btn--ghost" data-scroll-to="#top">Back to Top</button>
+                    </div>
+                </div>
+                <form class="contact__form" autocomplete="on">
+                    <label for="topic">Conversation spark</label>
+                    <select id="topic" name="topic">
+                        <option>Microgrid innovation</option>
+                        <option>Robotics & Haptics</option>
+                        <option>Product leadership</option>
+                        <option>Keynote invitation</option>
+                    </select>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Share how we can build the future together..."></textarea>
+                    <button type="submit" class="btn btn--primary">Send Message</button>
+                    <p class="contact__disclaimer">Submissions simulate a response to maintain privacy. You’ll see a personalized confirmation instantly.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="current-year"></span> Sam Musterman · Built with curiosity, empathy, and clean energy.</p>
+    </footer>
+
+    <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="false">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content" role="document">
+            <button class="modal__close" type="button" aria-label="Close project details" data-close-modal>×</button>
+            <div class="modal__body" id="modal-body" tabindex="-1"></div>
+        </div>
+    </div>
+
+    <template id="modal-template">
+        <article>
+            <header>
+                <h3 data-modal-title></h3>
+                <p class="modal__subtitle" data-modal-subtitle></p>
+            </header>
+            <section>
+                <h4>Impact Highlights</h4>
+                <ul data-modal-highlights></ul>
+            </section>
+            <section>
+                <h4>Technology Stack</h4>
+                <p data-modal-stack></p>
+            </section>
+            <section>
+                <h4>Key Learning</h4>
+                <p data-modal-learning></p>
+            </section>
+        </article>
+    </template>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
